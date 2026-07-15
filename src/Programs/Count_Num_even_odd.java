@@ -17,5 +17,6 @@ public static void main(String[] args) {
 	}
 	System.out.println("even:"+even);
 	System.out.println("odd:"+odd);
+	System.out.println("done");
 }
 }
